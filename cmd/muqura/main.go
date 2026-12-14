@@ -1,4 +1,4 @@
-// Command reapi-cache-mirror copies cached action results between equivalent platforms,
+// Command muqura copies cached action results between equivalent platforms,
 // so an action cached under Pool=a is also a cache hit for Pool=b. See README.md.
 package main
 
@@ -17,8 +17,8 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/metadata"
 
-	"github.com/Novosapiens/reapi-cache-mirror/internal/execlog"
-	"github.com/Novosapiens/reapi-cache-mirror/internal/mirror"
+	"github.com/Novosapiens/muqura/internal/execlog"
+	"github.com/Novosapiens/muqura/internal/mirror"
 )
 
 type listFlag []string
@@ -28,7 +28,7 @@ func (l *listFlag) Set(v string) error { *l = append(*l, v); return nil }
 
 func main() {
 	if err := run(); err != nil {
-		fmt.Fprintln(os.Stderr, "reapi-cache-mirror:", err)
+		fmt.Fprintln(os.Stderr, "muqura:", err)
 		os.Exit(1)
 	}
 }

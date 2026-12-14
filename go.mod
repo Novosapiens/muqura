@@ -1,3 +1,3 @@
-module github.com/Novosapiens/reapi-cache-mirror
+module github.com/Novosapiens/muqura
 
 go 1.23

@@ -18,7 +18,7 @@ import (
 	"google.golang.org/grpc/test/bufconn"
 	"google.golang.org/protobuf/proto"
 
-	"github.com/Novosapiens/reapi-cache-mirror/internal/mirror"
+	"github.com/Novosapiens/muqura/internal/mirror"
 )
 
 // server is an in-memory REAPI action cache and CAS.

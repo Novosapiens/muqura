@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Novosapiens/reapi-cache-mirror/internal/execlog"
+	"github.com/Novosapiens/muqura/internal/execlog"
 )
 
 func TestReadsEverySpawnWithDigestAndPlatform(t *testing.T) {

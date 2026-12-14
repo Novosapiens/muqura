@@ -1,4 +1,6 @@
-# reapi-cache-mirror
+# muqura
+
+*Mukura* (मुकुर) is a classical Sanskrit word for mirror.
 
 Share Bazel remote cache results between executor pools.
 
@@ -23,7 +25,7 @@ It uses only standard Remote Execution API calls (`GetActionResult`, `BatchReadB
 
 ```sh
 bazel test //... --execution_log_json_file=/tmp/exec.json
-reapi-cache-mirror \
+muqura \
   --remote=grpcs://remote.buildbuddy.io \
   --remote_header_env=x-buildbuddy-api-key=BUILDBUDDY_API_KEY \
   --exec_log=/tmp/exec.json \
