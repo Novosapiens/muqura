@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="96" alt="muqura logo"></p>
+
 # muqura
 
 *Mukura* (मुकुर) is a classical Sanskrit word for mirror.
